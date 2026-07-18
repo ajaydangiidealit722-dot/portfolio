@@ -7,10 +7,10 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 const rawBaseUrl = process.env.NEXT_PUBLIC_APP_URL
   ? process.env.NEXT_PUBLIC_APP_URL
   : process.env.VERCEL_PROJECT_PRODUCTION_URL
-  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-  : process.env.VERCEL_URL
-  ? `https://${process.env.VERCEL_URL}`
-  : "https://ajaydangi.dev";
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}`
+      : "https://ajaydangi.dev";
 
 const baseUrl = rawBaseUrl.replace(/\/$/, "");
 
@@ -31,6 +31,27 @@ export const metadata: Metadata = {
     "AWS",
     "Ideal IT Techno",
   ],
+  icons: {
+    icon: [
+      { url: "/favicon-32x32.png", sizes: "35x35", type: "image/png" },
+      { url: "/favicon-16x16.png", sizes: "18x18", type: "image/png" },
+      {
+        url: "/android-chrome-192x192.png",
+        sizes: "200x200",
+        type: "image/png",
+      },
+      {
+        url: "/android-chrome-512x512.png",
+        sizes: "520x520",
+        type: "image/png",
+      },
+    ],
+    shortcut: "/favicon.ico",
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "200x200", type: "image/png" },
+    ],
+  },
+  manifest: "/site.webmanifest",
   openGraph: {
     title: "Ajay Dangi | Node.js Developer Portfolio",
     description:
