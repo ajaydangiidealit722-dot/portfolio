@@ -361,17 +361,6 @@ export default function Home() {
         >
           {[
             {
-              icon: "⚛️",
-              title: "Frontend Development",
-              skills: [
-                { name: "Html", icon: <SiHtml5 color="#e74900ff" /> },
-                { name: "Css", icon: <SiCss color="#0e3fe0ff" /> },
-                { name: "Bootstrap", icon: <SiBootstrap color="#06B6D4" /> },
-                { name: "React.js", icon: <SiReact color="#61DAFB" /> },
-                { name: "Next.js", icon: <SiNextdotjs color="#FFFFFF" /> },
-              ],
-            },
-            {
               icon: "⚙️",
               title: "Backend Development",
               skills: [
@@ -525,6 +514,17 @@ export default function Home() {
                   name: "Github copilot",
                   icon: <SiGithubcopilot color="#FF4C29" />,
                 },
+              ],
+            },
+            {
+              icon: "⚛️",
+              title: "Frontend Development",
+              skills: [
+                { name: "Html", icon: <SiHtml5 color="#e74900ff" /> },
+                { name: "Css", icon: <SiCss color="#0e3fe0ff" /> },
+                { name: "Bootstrap", icon: <SiBootstrap color="#06B6D4" /> },
+                { name: "React.js", icon: <SiReact color="#61DAFB" /> },
+                { name: "Next.js", icon: <SiNextdotjs color="#FFFFFF" /> },
               ],
             },
           ].map((category, idx) => (
